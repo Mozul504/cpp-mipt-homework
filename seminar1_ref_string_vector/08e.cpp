@@ -9,8 +9,6 @@ void countLetters(const std::string& str, int& numLetters, int& numDigits)
 
     for (char c : str)
     {
-        unsigned char uc = static_cast<unsigned char>(c);
-
         if (std::isalpha(uc))
             ++numLetters;
         else if (std::isdigit(uc))
