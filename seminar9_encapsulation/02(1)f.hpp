@@ -8,10 +8,8 @@ private:
     float y_;
 
 public:
-    // Конструктор по умолчанию и с параметрами
     Vector2f(float x = 0.0f, float y = 0.0f) : x_(x), y_(y) {}
 
-    // --- Методы класса (изменяют текущий вектор) ---
     
     Vector2f& operator+=(const Vector2f& other) 
     {
@@ -34,16 +32,12 @@ public:
         return *this;
     }
 
-    // Добавлено для того, чтобы работал тестовый код (a /= 5)
     Vector2f& operator/=(float scalar) 
     {
         x_ /= scalar;
         y_ /= scalar;
         return *this;
     }
-
-    // --- Свободные функции (друзья класса) ---
-    // Для передачи векторов используем константные ссылки (const Vector2f&)
 
     // Сложение
     friend Vector2f operator+(const Vector2f& a, const Vector2f& b) 
