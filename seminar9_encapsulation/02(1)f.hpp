@@ -114,26 +114,3 @@ public:
         return is;
     }
 };
-
-// --- Тестовый код из задания ---
-int main() 
-{
-    Vector2f a = {1.0, 2.0};
-    Vector2f b = {4.0, -1.0};
-    
-    std::cout << "a = " << a << std::endl << "b = " << b << std::endl;
-    
-    std::cout << "a + b = " << a + b << std::endl;
-    
-    std::cout << "-a = " << -a << std::endl;
-    
-    std::cout << "Scalar product of a and b = " << a * b << std::endl;
-    
-    a /= 5;
-    std::cout << "a after a /= 5: " << a << std::endl;
-    
-    a += b;
-    std::cout << "a after a+= b: " << a << std::endl;
-
-    return 0;
-}
